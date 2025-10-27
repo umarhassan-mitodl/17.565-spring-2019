@@ -1,0 +1,69 @@
+{
+  "term": "Spring",
+  "year": "2019",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "History",
+      "Jewish History"
+    ],
+    [
+      "Humanities",
+      "History",
+      "Middle Eastern History"
+    ],
+    [
+      "Humanities",
+      "History",
+      "Modern History"
+    ],
+    [
+      "Social Science",
+      "Anthropology",
+      "Cultural Anthropology"
+    ],
+    [
+      "Social Science",
+      "Political Science",
+      "International Relations"
+    ],
+    [
+      "Social Science",
+      "Public Administration",
+      "Regional Politics"
+    ]
+  ],
+  "legacy_uid": "6942d9a7-12af-7735-ce26-3a98ce0e7022",
+  "instructors": {
+    "content": [
+      "3b5c42ab-95d2-8921-515e-1117a616a655"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "b7feb615-bc4a-d25b-f8d2-5b6be695ee1d",
+    "website": "17-565-israel-history-politics-culture-identity-spring-2019"
+  },
+  "course_title": "Israel: History, Politics, Culture, Identity",
+  "course_description": "This course examines Israeli identity using a broad array of materials, including popular music, film, documentaries, and art, in addition to academic historical writings. Topics include Israel's political system and society, ethnic relations, settlement projects, and the Arab minorities in the Jewish state. Students also discuss whether there is a unique Israeli culture and the struggle for Israel's identity.\n\nPreference is given to students in the {{% resource_link \"b1a0e75b-9e37-4e32-ae1c-95a9ebf6c3f4\" \"MISTI MIT-Israel\" %}} program.\n",
+  "department_numbers": [
+    "17"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "17.565",
+  "course_image_thumbnail": {
+    "content": "7d5e237a-9cfa-9ddb-02a8-83ea8853a569",
+    "website": "17-565-israel-history-politics-culture-identity-spring-2019"
+  },
+  "learning_resource_types": [
+    "Written Assignments with Examples",
+    "Lecture Notes"
+  ],
+  "site_uid": "4e7b3838-bd1e-4da4-b76a-9b6e82f4b3c9",
+  "site_short_id": "17.565-spring-2019",
+  "site_url_path": "courses/17-565-israel-history-politics-culture-identity-spring-2019",
+  "title": "Course Metadata"
+}
